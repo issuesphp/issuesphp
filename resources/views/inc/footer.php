@@ -2,7 +2,7 @@
 
 	<div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
 		© 2026 Copyright:
-		<a class="text-reset fw-bold" href="https://issuesphpframework.online/" target="_blank">IssuesPHP Framework PHP</a>
+		<a class="text-reset fw-bold" href="https://issuesphp.blogspot.com/p/issuesphp.html" target="_blank">IssuesPHP Framework PHP</a>
 	</div>
 
 </footer>
