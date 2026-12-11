@@ -1,7 +1,5 @@
 <?php
 
-require __DIR__.'/../bootstrap/app.php';
-
 use Issues\Display\Routes\Route;
 
 use Issues\Request\Request;
