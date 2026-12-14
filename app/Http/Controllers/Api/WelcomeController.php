@@ -21,6 +21,18 @@ class WelcomeController extends IpApiController
 
 	}
 
+	public function store($request) 
+	{	
+
+		$data=array(					
+			'welcome' => $request->welcome													
+		);
+
+		return $this->json($data); 
+
+
+	}
+
 
 }
 
