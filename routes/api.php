@@ -11,6 +11,8 @@ function routeApiFactory($segment,$param1,$param2,$param3) {
 
 	Route::get('welcome', 'api', 'welcomes',$segment);
 
+	Route::delete('welcome', 'delete', 'delete',$segment,$param1);
+
 
 	
 	if (!empty(Request::getPost('welcome'))) {

@@ -33,6 +33,12 @@ class WelcomeController extends IpApiController
 
 	}
 
+	public function delete($id) 
+	{ 
+		return $this->json($id); 
+
+	}
+
 
 }
 
