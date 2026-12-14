@@ -4,7 +4,7 @@ namespace App\Models;
 
 use Issues\Model\IpModel;
 
-
+use Issues\Database\Connection\Connection;
 
 class Security extends MainModel
 {	
@@ -33,7 +33,23 @@ class Security extends MainModel
 		$query = IpModel::introduceUser('users',$rowData);
 		return $query;	
 
-	}	
+	}
+
+	public function getUsers()
+	{ 		
+
+		$conn = Connection::getPDO();		
+
+		$sql = 'SELECT * FROM users WHERE id=1';
+
+		$result = $conn->query($sql);		
+		
+
+		$row = $result->fetchAll();		
+
+		return $row;		
+
+	}		
 
 	
 }
