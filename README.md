@@ -26,6 +26,10 @@
 
 ## 📦 Installation
 
+- PHP 8.3 >=
+- PostgreSQL (Or MySQL)
+- [Composer](https://getcomposer.org/)
+
 Create a new project directly via Composer:
 
 ```bash
@@ -38,14 +42,9 @@ Open `http://localhost/nameapp` in your browser or start testing your endpoints 
 
 ---
 
-## Setup
-
-- PHP 8.3 >=
-- PostgreSQL (Or MySQL)
-- [Composer](https://getcomposer.org/)
-
 ## Examples
 
+- [YOUTUBE TUTORIAL](https://www.youtube.com/watch?v=CIk4tkEwZN0)
 - [API REST](https://github.com/issuesphp/issuesphp_apirest)
 - [SERVICES](https://github.com/issuesphp/issuesphp_gisem)
 - [CRUD](https://github.com/issuesphp/issuesphp_crud)
@@ -134,7 +133,7 @@ Distributed under the [MIT](LICENSE) License. See `LICENSE` for more information
 
 - Follow the IssuesPHP Framework:
 - YouTube: **[youtube.com/@joncastdev](https://youtube.com/@issuesphp)** — Videos every week
-- Twitch: **[twitch.tv/joncastdev](https://twitch.tv/joncastdev)** — Live coding on Mondays, Wednesdays, and Fridays at 9PM UTC
-- LinkedIn: **[linkedin.com/in/joncastdev](https://www.linkedin.com/in/joncastdev)**
+- Twitch: **[twitch.tv/joncastdev](https://twitch.tv/issuesphpframework)** — Live coding on Mondays, Wednesdays, and Fridays at 9PM UTC
+- LinkedIn: **[linkedin.com/in/joncastdev](https://www.linkedin.com/company/issuesphp)**
 - Instagram: **[instagram.com/joncastdev](https://www.instagram.com/joncastdev)**
-- Tiktok: **[tiktok.com/@joncastdev](https://www.tiktok.com/@joncastdev)**
+- Tiktok: **[tiktok.com/@joncastdev](https://www.tiktok.com/@issuesphp)**
