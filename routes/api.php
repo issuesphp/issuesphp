@@ -13,6 +13,12 @@ function routeApiFactory($segment,$param1,$param2,$param3) {
 
 	Route::delete('welcome', 'delete', 'delete',$segment,$param1);
 
+	$datas = array(
+		"id" => 1 		         
+	);
+
+	Route::put('welcome', 'update','update', 'update',$datas,$param1);	
+
 
 	
 	if (!empty(Request::getPost('welcome'))) {
