@@ -21,6 +21,18 @@ class WelcomeController extends IpApiController
 
 	}
 
+	public function show($id) 
+	{ 
+		return $this->json($id); 
+
+	}
+
+	public function all($request) 
+	{ 
+		return $this->json($request); 
+
+	}
+
 	public function store($request) 
 	{	
 
@@ -35,7 +47,7 @@ class WelcomeController extends IpApiController
 
 	public function delete($id) 
 	{ 
-		return $this->json($id); 
+
 
 	}
 
