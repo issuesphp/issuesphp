@@ -27,9 +27,13 @@ class WelcomeController extends IpApiController
 
 	}
 
-	public function all($request) 
-	{ 
-		return $this->json($request); 
+	public function all($requestParams) 
+	{
+
+		$param1 = $requestParams->param1;
+		$param2 = $requestParams->param2;  
+
+		return $this->json($requestParams);
 
 	}
 
@@ -41,6 +45,12 @@ class WelcomeController extends IpApiController
 		);
 
 		return $this->json($data); 
+
+
+	}
+
+	public function update($requestParams) 
+	{		
 
 
 	}
