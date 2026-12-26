@@ -8,6 +8,8 @@ use Issues\Session\Session;
 
 use Issues\Helper\Hash;
 
+use Issues\Request\Request;
+
 
 class SecurityController extends MainController
 {
@@ -19,13 +21,15 @@ class SecurityController extends MainController
 
 	}
 
-	public function signin($request) 
-	{	
+	public function signin()  
+	{		
+
 		$security = new Security();
 
-		$user = $security->checkUser($request->email,$request->password);
+		$email = Request::getPost('email');
+		$password = Request::getPost('password');	
 
-
+		$user = $security->checkUser($email,$password);
 
 		if ($user) {
 
@@ -36,10 +40,10 @@ class SecurityController extends MainController
 			);
 			
 			Session::set('email', $data['email']);
-			Session::set('role_id', $data['role_id']);
+			Session::set('role_id', $data['role_id']);		
 
 			$userEmail = Session::get('email');
-			$userRol = Session::get('role_id');
+			$userRol = Session::get('role_id');			
 			
 
 			$this->nivUsers($data['role_id']);				
@@ -93,19 +97,27 @@ class SecurityController extends MainController
 
 	}
 
-	public function store($request) 
+	public function store() 
 	{
 		
-		$security = new Security();		
+		$security = new Security();
 
 
-		if ($request->question == $request->total) {
+		$email = Request::getPost('email');
+		$username = Request::getPost('username');  
+		$password = Request::getPost('password');
+		$question = Request::getPost('question');
+		$total = Request::getPost('total');             
+		
+
+
+		if ($question == $total) {
 
 
 			$data=array(					
-				'email' => $request->email,
-				'username' => $request->username,
-				'password' => $request->password,
+				'email' => $email,
+				'username' => $username,
+				'password' => $password,
 				'role_id' => '2'											
 			);
 
