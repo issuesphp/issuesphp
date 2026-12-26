@@ -4,6 +4,8 @@ namespace App\Http\Controllers\Api;
 
 use Issues\Controller\Request\IpApiController;
 
+use Issues\Request\Request;
+
 
 class WelcomeController extends IpApiController
 {
@@ -27,29 +29,29 @@ class WelcomeController extends IpApiController
 
 	}
 
-	public function all($requestParams) 
+	public function all($p1,$p2) 
 	{
 
-		$param1 = $requestParams->param1;
-		$param2 = $requestParams->param2;  
+		$param1 = $p1;
+		$param2 = $p2;  
 
-		return $this->json($requestParams);
+		return $this->json($param1);
 
 	}
 
-	public function store($request) 
+	public function store() 
 	{	
 
-		$data=array(					
-			'welcome' => $request->welcome													
-		);
+		// $data=array(					
+		// 	'welcome' => $request->welcome													
+		// );
 
 		return $this->json($data); 
 
 
 	}
 
-	public function update($requestParams) 
+	public function update($id) 
 	{		
 
 
