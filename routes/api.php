@@ -1,6 +1,6 @@
 <?php
 
-use Issues\Display\RouteApis\RouteApi;
+use Issues\Display\Routes\RouteApi;
 
 
 function RouteApiFactory($segment,$param1,$param2,$param3) {
@@ -16,6 +16,8 @@ function RouteApiFactory($segment,$param1,$param2,$param3) {
 	RouteApi::put('welcome', 'update','update', 'update',$param1);	
 
 	RouteApi::post('welcome', 'store','store', 'store');
+
+	RouteApi::post('security', 'signin','signin', 'signin');
 
 
 
