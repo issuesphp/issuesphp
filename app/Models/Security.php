@@ -27,6 +27,26 @@ class Security extends MainModel
 
 	}
 
+	public function updateAuthTable($email, $token_hash , $expire_in)
+	{ 		
+
+		$conn = Connection::getPDO();
+
+
+		$sql = 'UPDATE users SET token_hash = :token_hash, expire_in = :expire_in   WHERE email = :email';
+
+		$stmt = $conn->prepare($sql);
+
+		$result = $stmt->execute([
+			'email'    => $email,	
+			'token_hash'    => $token_hash,			
+			'expire_in'       => $expire_in
+		]);				
+
+		return $result;		
+
+	}	
+
 	public function insert($rowData)
 	{ 
 		
