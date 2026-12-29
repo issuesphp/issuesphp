@@ -15,9 +15,7 @@ class SecurityController extends IpApiController
 {
 	
 	public function signin()  
-	{
-
-		
+	{		
 
 		$security = new Security();
 
@@ -32,24 +30,40 @@ class SecurityController extends IpApiController
 
 			$data = Http::setBearerToken();			
 
-			updateAuthTable($email, $data['token_hash'] , $data['expires_in']);
+			$security->updateAuthTable($email, $data['token_hash']);
 
-			$resp = array(
-				'token' => $data['access_token'],
-				'message' => 'Success'				
-			);
+			$usertoken = $security->checkUserToken($email,$data['access_token']);
 
-			return $this->json($resp); 
+			
+
+			if ($usertoken) {
+
+
+
+				$resp = array(
+					'token' => $data['access_token'],
+					'message' => 'Success'				
+				);
+
+				return $this->json($resp); 
+
+				
+
+			}
+
+
 
 
 		}else{ 			
+
+			
 
 			Http::unauthorized('401 Unauthorized');		
 
 		}		
 
 
-	}	
+	}
 
 
 
