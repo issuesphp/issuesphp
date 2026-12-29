@@ -6,6 +6,8 @@ use Issues\Controller\Request\IpApiController;
 
 use Issues\Request\Request;
 
+use Issues\Http\Http;
+
 
 class WelcomeController extends IpApiController
 {
@@ -20,6 +22,25 @@ class WelcomeController extends IpApiController
 		);
 
 		return $this->json($data);  
+
+	}
+
+	public function secret() 
+	{ 
+
+		Http::validBearerToken();
+
+		Http::ok('200 OK'); 
+		
+
+		$data = array(
+			"message" => 'show me the secret'			       
+		);
+
+
+		return $this->json($data); 
+
+		
 
 	}
 

@@ -30,32 +30,17 @@ class SecurityController extends IpApiController
 
 			$data = Http::setBearerToken();			
 
-			$security->updateAuthTable($email, $data['token_hash']);
+			$security->updateAuthTable($email, $data['token_hash']);			
 
-			$usertoken = $security->checkUserToken($email,$data['access_token']);
+			$resp = array(
+				'token' => $data['access_token'],
+				'message' => 'Success'				
+			);
 
-			
-
-			if ($usertoken) {
-
-
-
-				$resp = array(
-					'token' => $data['access_token'],
-					'message' => 'Success'				
-				);
-
-				return $this->json($resp); 
-
-				
-
-			}
+			return $this->json($resp); 
 
 
-
-
-		}else{ 			
-
+		}else{ 	
 			
 
 			Http::unauthorized('401 Unauthorized');		
@@ -64,7 +49,6 @@ class SecurityController extends IpApiController
 
 
 	}
-
 
 
 }
