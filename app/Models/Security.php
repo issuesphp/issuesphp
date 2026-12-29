@@ -19,6 +19,14 @@ class Security extends MainModel
 
 	}
 
+	public function checkUserToken($email, $token)
+	{ 		
+
+		$query = IpModel::getUserTokenlogin($this->table,$email, $token);
+		return $query;	
+
+	}	
+
 	public function getAuthTable()
 	{ 		
 
