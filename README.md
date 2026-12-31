@@ -12,6 +12,10 @@
 
 ---
 
+## Sponsors
+
+* [Paypal](https://www.paypal.com/paypalme/programadorjonathan) - Thank you very much for your contribution.
+
 ## ✨ Why IssuesPHP?
 
 **IssuesPHP** removes the overhead of heavy monolithic frameworks without sacrificing structure or scalability. Its architecture lets you go from a full MVC web interface to an independent microservice using the exact same clean syntax:

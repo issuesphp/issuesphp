@@ -25,7 +25,17 @@ class Security extends MainModel
 		$query = IpModel::getUserTokenlogin($this->table,$email, $token);
 		return $query;	
 
+	}
+
+	public function checkBearerToken($table,$token)
+	{ 		
+
+		$query = IpModel::validUserToken($table,$token);
+		return $query;	
+
 	}	
+
+
 
 	public function getAuthTable()
 	{ 		
@@ -73,7 +83,7 @@ class Security extends MainModel
 		$result = $conn->query($sql);		
 		
 
-		$row = $result->fetchAll();		
+		$row = $result->fetchAll(PDO::FETCH_ASSOC);		
 
 		return $row;		
 
