@@ -15,9 +15,9 @@ function routeFactory($segment,$param1,$param2,$param3) {
 
 	Route::get('user', 'dashboard', 'dashboard',$segment);
 
-	Route::post('security', 'signin','signin', 'signin');	
+	Route::post('security', 'signin','signin', $segment);	
 
-	Route::post('security', 'store','save', 'save');
+	Route::post('security', 'store','save', $segment);
 	
 
 }

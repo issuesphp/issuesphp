@@ -8,6 +8,8 @@ use Issues\Request\Request;
 
 use Issues\Http\Http;
 
+use Issues\Config\App\App;
+
 
 class WelcomeController extends IpApiController
 {
@@ -18,7 +20,8 @@ class WelcomeController extends IpApiController
 		$message = 'Welcome to IssuesPHP Framework';
 
 		$data = array(
-			"message" => $message      
+			"message" => $message,
+			"version" => App::ISSUESPHP_VERSION        
 		);
 
 		return $this->json($data);  

@@ -1,4 +1,4 @@
-<p align="center"><a href="esphpframework.online/" target="_blank"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcBU3VnE-rXNhzzOWyeuCr9c3xaVJALX3oxHxj2Txz3Awc3WPCKhiVT3FElkQvAUEV-o50vz_M0HEYwJrDPlOsrcPW9qNgdh9Rds0OJc4pnoK6ZTSxz45BvaaK9FtHmdrTVUUDIEKlPLeHaFZia5A_63HSXOqMhiBxVSg8xtwUZK8rrHMvhrqzSDWeydFG/s1600/issuesphp.png" ></a></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=CIk4tkEwZN0" target="_blank"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcBU3VnE-rXNhzzOWyeuCr9c3xaVJALX3oxHxj2Txz3Awc3WPCKhiVT3FElkQvAUEV-o50vz_M0HEYwJrDPlOsrcPW9qNgdh9Rds0OJc4pnoK6ZTSxz45BvaaK9FtHmdrTVUUDIEKlPLeHaFZia5A_63HSXOqMhiBxVSg8xtwUZK8rrHMvhrqzSDWeydFG/s1600/issuesphp.png" ></a></p>
 
 <p align="center">High-performance long-living full-stack PHP framework</p>
 
@@ -46,6 +46,12 @@ composer create-project issuesphp/issuesphp nameapp
 cd nameapp
 php issues.php
 ```
+Connect the database and run the migrations in the `app/Config/Database.php` file.
+
+```bash
+issuesphp:make:auth
+```
+
 In the `bootstrap/app.php` file, select the project type as either web or api.
 
 ```bash
