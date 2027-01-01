@@ -6,6 +6,7 @@ require 'routes/web.php';
 require 'routes/api.php';
 
 use Issues\Display\Routes\Route;
+use Issues\Display\Routes\RouteApi;
 
 use Issues\Request\Request;
 
