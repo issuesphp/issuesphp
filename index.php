@@ -20,7 +20,7 @@ if ($projectType == 'web') {
 
 	if (empty(Request::getGet('controller'))&&empty(Request::getGet('method'))) {	
 
-		Route::init();
+		Route::get('welcome', 'index', 'welcomes','welcomes');	
 	}
 
 	routeFactory($segment,$param1,$param2,$param3);
