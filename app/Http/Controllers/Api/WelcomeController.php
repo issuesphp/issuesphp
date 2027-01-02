@@ -8,6 +8,8 @@ use Issues\Request\Request;
 
 use Issues\Http\Http;
 
+use Issues\Service\Service;
+
 use Issues\Config\App\App;
 
 
@@ -25,6 +27,17 @@ class WelcomeController extends IpApiController
 		);
 
 		return $this->json($data);  
+
+	}
+
+	public function connect() 
+	{
+
+		$data = Service::requestGet('v4/character/devmer');    
+
+		Http::ok();
+
+		return $this->json($data); 		
 
 	}
 
